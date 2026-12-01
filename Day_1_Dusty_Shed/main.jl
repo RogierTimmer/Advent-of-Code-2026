@@ -6,7 +6,7 @@ using StatsBase
 
 
 # Read the data from a CSV file
-input  = open("input.txt", "r")
+input = open(joinpath(@__DIR__, "input.txt"), "r")
 data = CSV.read(input, DataFrame, header=false)
 close(input)
 
