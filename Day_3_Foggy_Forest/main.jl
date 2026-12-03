@@ -91,3 +91,5 @@ for a in 1:length(tree_list)
 end
 
 println("Total number of squares found: ", length(squares))
+
+# Second ⭐ earned
